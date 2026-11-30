@@ -2,16 +2,20 @@
 
 ## About Me
 - 🎓 Student from Iraq
-- 💻 Interested in Linux, Android ROMs, Hardware
-- 🐧 Built **Lindx** — a Linux distribution based on Ubuntu then Debian
+- 💻 Focused on Linux, Android ROMs, and PC hardware
+- 🐧 Building **Lindx** — a Debian-based Linux distribution with a custom kernel (Xamnod)
 
 ## Skills
-- Linux (Ubuntu/Debian), package management, ISO building
-- Android Root/ROM, bootloader, custom recovery
-- PC hardware assembly & troubleshooting
+- **Linux**: Debian/Ubuntu, package management, ISO building, custom kernels
+- **Android**: Root, custom ROMs, bootloader, recovery
+- **Hardware**: PC assembly, troubleshooting, upgrades
 
 ## Projects
-- [Lindx](https://github.com/amane-2015/Lindx) — Linux distro
+- [**Lindx**](https://github.com/amane-2015/Lindx) — A hardened, gaming-ready Linux distribution based on Debian, powered by the Xamnod kernel. XFCE desktop.
+
+## Currently
+- 🔧 Developing Lindx v3.2
+- 📚 Learning more about kernel development and security hardening
 
 ## Contact
-- GitHub: @amane-2015
+- GitHub: [@amane-2015](https://github.com/amane-2015)
