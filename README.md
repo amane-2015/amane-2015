@@ -19,3 +19,8 @@
 
 ## Contact
 - GitHub: [@amane-2015](https://github.com/amane-2015)
+
+
+## Languages
+- Arabic
+- English
