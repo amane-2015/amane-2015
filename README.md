@@ -24,3 +24,8 @@
 ## Languages
 - Arabic
 - English
+
+
+## Programming languages 
+- c
+- bash
