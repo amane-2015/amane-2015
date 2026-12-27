@@ -27,5 +27,5 @@
 
 
 ## Programming languages 
-- c
+- c (Review takes place after learning.)
 - bash
